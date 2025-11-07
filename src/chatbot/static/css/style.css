@@ -1,0 +1,111 @@
+:root {
+    --coffee-brown: #6f4e37;
+    --cream: #fef8f0;
+    --warm-grey: #e0d7cd;
+    --accent: #d2996e; /* subtle warm highlight */
+    --blue: #3d88f9; /* for user messages */
+}
+
+
+
+.chat-window { 
+
+    * {
+        font-family: "Raleway", sans-serif;
+    }
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 60px;
+    right: 20px;
+    height: 600px;
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--cream);
+    overflow: hidden;
+
+    .close {
+        border: none;
+        padding: 8px 0;
+        background-color: var(--coffee-brown);
+        color: var(--cream);
+        border-radius: 20px 20px 0 0;
+        cursor: pointer;
+    }
+
+    .chat {
+        flex: 1;
+        padding: 0 8px;
+        overflow-y: scroll;
+
+        p {
+            border-radius: 20px;
+            width: 80%;
+            margin: 8px 0;
+            font-size: 16px;
+            line-height: 1.4;
+        }
+
+        div.model {
+
+            p {
+                background-color: var(--warm-grey);
+                color: #3a2c25;
+                padding: 16px;
+            }
+        }
+
+        div.user {
+            display: flex;
+            justify-content: flex-end;
+
+            p {
+                background-color: var(--accent);
+                color: white;
+                padding: 16px;
+            }
+        }
+    }
+
+    .input-area {
+        height: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 8px;
+        border-top: 1px solid lightgrey;
+        background-color: var(--cream);
+        
+
+        input {
+            height: 40px;
+            flex:1;
+            border: none;
+            background-color: var(--warm-grey);
+            border-radius: 20px;
+            padding-left: 20px;
+            padding-right: 20px;
+            font-size: 16px;
+        }
+
+        button {
+            height: 40px;
+            width: 40px;
+            border-radius: 100%;
+            border: none;
+            margin-left: 12px;
+            background-color: var(--coffee-brown);
+            color: var(--cream);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        img {
+            width: 18px;
+        }
+    }
+}
+
